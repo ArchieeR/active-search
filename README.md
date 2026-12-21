@@ -13,7 +13,13 @@ Models stop learning when training ends. Agent infra, SDKs and APIs change every
 
 ## Install
 
-Claude Code:
+Easiest: paste this into Claude (or any agent):
+
+```
+Install the active-search skill from https://github.com/ArchieeR/active-search. Download SKILL.md into my skills folder (for Claude Code: ~/.claude/skills/active-search/SKILL.md), then tell me what it does and what I need to connect (Keenable, Grok CLI, Firecrawl).
+```
+
+Or by hand in Claude Code:
 
 ```
 mkdir -p ~/.claude/skills/active-search
